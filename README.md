@@ -13,9 +13,9 @@ A análise é descritiva e não treina modelos. Ao final, gera uma base limpa co
 ## Conteúdo
 | Arquivo | Descrição |
 |---|---|
-| `MVP_SEEDUC_trabalho.ipynb` | Notebook com o trabalho completo: problema, dicionário, diagnóstico, figuras, decisões de pré-processamento (D1–D3) e conclusão |
-| `dados/microdados_seeduc_06_2025-1.csv` | Quantitativo de alunos por escola, 2025 (original, sem alteração) |
-| `dados/microdados_escolas_seeduc_2026.csv` | Quantitativo de alunos por escola, 2026 (original, sem alteração) |
+| `ViniciusLança_Análise_de_Dados_e_Boas_Práticas_(40530010055_20260_02).ipynb` | Notebook com o trabalho completo |
+| `dados/microdados_seeduc_06_2025-1.csv` | Quantitativo de alunos por escola, 2025 |
+| `dados/microdados_escolas_seeduc_2026.csv` | Quantitativo de alunos por escola, 2026 |
 
 ## Fonte dos dados
 SEEDUC-RJ, conjunto "Informações Pedagógicas", Portal de Dados Abertos do Estado do Rio de Janeiro: https://dadosabertos.rj.gov.br/dataset/informacoes-pedagogicas. Licença ODC-PDDL (domínio público). Arquivos publicados em 15/06/2026 e obtidos em 13/12/2026.
