@@ -21,7 +21,7 @@ A análise é descritiva e não treina modelos. Ao final, gera uma base limpa co
 SEEDUC-RJ, conjunto "Informações Pedagógicas", Portal de Dados Abertos do Estado do Rio de Janeiro: https://dadosabertos.rj.gov.br/dataset/informacoes-pedagogicas. Licença ODC-PDDL (domínio público). Arquivos publicados em 15/06/2026 e obtidos em 13/12/2026.
 
 ## Como executar
-1. Abra `MVP_SEEDUC_trabalho.ipynb` no Google Colab.
+1. Abra `ViniciusLança_Análise_de_Dados_e_Boas_Práticas_(40530010055_20260_02).ipynb` no Google Colab.
 2. Execute todas as células (Ambiente de execução → Executar tudo).
 
 O notebook lê os CSVs diretamente pelas URLs raw deste repositório. Não é preciso baixar arquivos, criar conta ou informar credenciais. Bibliotecas usadas: pandas, NumPy, Matplotlib e seaborn (versões impressas na seção 3 do notebook).
